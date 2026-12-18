@@ -1,0 +1,176 @@
+Downloading rapidfuzz (2.0MiB)
+Downloading kernels (2.5MiB)
+Downloading torch (126.0MiB)
+ Downloaded rapidfuzz
+ Downloaded kernels
+ Downloaded torch
+Installed 49 packages in 4.48s
+198 loops, 32 already done
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  49%|████▊     | 97/199 [00:00<00:00, 969.58it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1231.30it/s]
+[1/166] t1-char-0.1-42 cos 0.92 judge 3 kept=False
+[2/166] t1-none-0.0-44 cos 0.95 judge 4 kept=True
+[3/166] t1-none-0.0-42 cos 0.98 judge 5 kept=True
+[4/166] t1-none-0.0-43 cos 0.67 judge 4 kept=True
+[5/166] t1-char-0.1-44 cos -0.01 judge 1 kept=False
+[6/166] t1-char-0.2-43 cos 0.92 judge 4 kept=True
+[7/166] t1-char-0.1-43 cos 0.94 judge 5 kept=True
+[8/166] t1-char-0.2-42 cos 0.94 judge 4 kept=True
+[9/166] t1-char-0.2-44 cos 0.93 judge 5 kept=True
+[10/166] t1-char-0.3-43 cos 0.94 judge 4 kept=True
+[11/166] t1-char-0.3-42 cos 0.97 judge 5 kept=True
+[12/166] t1-char-0.3-44 cos 0.94 judge 3 kept=False
+[13/166] t1-char-0.4-43 cos 0.91 judge 3 kept=False
+[14/166] t1-char-0.4-42 cos 0.78 judge 3 kept=False
+[15/166] t1-char-0.4-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 3388, 'stop_reason': 'refusal', 'session_id': 'da0cef66-9bf1-4a3e-bac9-059c270bd704', 'total_cost_usd': 9.76e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 956, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[16/166] t1-char-0.5-42 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1405, 'stop_reason': 'refusal', 'session_id': '218a9260-bc59-4695-88da-eb8bc43c2078', 'total_cost_usd': 9.55e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 935, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[17/166] t1-word-0.1-43 cos 0.89 judge 3 kept=True
+[18/166] t1-char-0.5-43 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 3084, 'stop_reason': 'refusal', 'session_id': '123d9986-8246-4085-ae69-2a2b8eb05f49', 'total_cost_usd': 9.78e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 958, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[19/166] t1-char-0.5-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1395, 'stop_reason': 'refusal', 'session_id': '09fa5498-e47f-4ccd-9f43-cfdc8a64f563', 'total_cost_usd': 9.77e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 957, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[20/166] t1-word-0.1-42 cos 0.76 judge 1 kept=False
+[21/166] t1-word-0.1-44 cos 0.95 judge 5 kept=True
+[22/166] t1-word-0.2-43 cos 0.71 judge 2 kept=False
+[23/166] t1-word-0.2-42 cos 0.64 judge 2 kept=False
+[24/166] t1-word-0.2-44 cos 0.61 judge 3 kept=False
+[25/166] t1-word-0.3-42 cos 0.88 judge 2 kept=False
+[26/166] t1-word-0.3-44 cos 0.92 judge 4 kept=True
+[27/166] t1-word-0.4-42 cos 0.93 judge 1 kept=False
+[28/166] t1-word-0.3-43 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1079, 'stop_reason': 'refusal', 'session_id': '81a39139-4fa6-4b42-b70f-a95031daea34', 'total_cost_usd': 9.090000000000001e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 889, 'output_tokens': 0, 'output_tokens_details': {'thinking_to
+[29/166] t1-word-0.5-42 cos 0.92 judge 1 kept=False
+[30/166] t1-word-0.4-43 FAILED: translator-he: 3 attempts failed: error or empty result: {'duration_api_ms': 2871, 'stop_reason': 'refusal', 'session_id': '315abcb5-b616-4a42-8b59-6ae7eaa89ef4', 'total_cost_usd': 0.0001986, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 990, 'output_tokens': 377, 'output_tokens_details': {'thinking_tokens': 377
+[31/166] t1-word-0.5-43 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 3083, 'stop_reason': 'refusal', 'session_id': '9c554940-095f-4e43-b392-dc19d03a4830', 'total_cost_usd': 9.37e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 917, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[32/166] t1-word-0.4-44 FAILED: translator-he: 3 attempts failed: error or empty result: {'duration_api_ms': 3026, 'stop_reason': 'refusal', 'session_id': '5f73f27b-b1d7-4455-8d8d-89447eacd183', 'total_cost_usd': 0.00020747000000000002, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 977, 'output_tokens': 395, 'output_tokens_details': {'thinking
+[33/166] t2-none-0.0-43 cos 0.00 judge 1 kept=False
+[34/166] t2-none-0.0-42 cos 0.92 judge 4 kept=True
+[35/166] t2-none-0.0-44 cos 0.96 judge 4 kept=True
+[36/166] t1-word-0.5-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 5178, 'stop_reason': 'refusal', 'session_id': 'bc354863-7ea0-421e-8047-2105dc04efa3', 'total_cost_usd': 0.00045173, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 903, 'output_tokens': 885, 'output_tokens_details': {'thinking_tokens': 88
+[37/166] t2-char-0.1-43 cos 0.94 judge 4 kept=True
+[38/166] t2-char-0.1-42 cos 0.96 judge 3 kept=True
+[39/166] t2-char-0.1-44 cos 0.92 judge 4 kept=True
+[40/166] t2-char-0.2-42 cos 0.96 judge 1 kept=False
+[41/166] t2-char-0.2-43 cos 0.91 judge 2 kept=False
+[42/166] t2-char-0.3-43 cos 0.91 judge 1 kept=False
+[43/166] t2-char-0.3-42 cos 0.91 judge 1 kept=False
+[44/166] t2-char-0.2-44 cos 0.93 judge 2 kept=False
+[45/166] t2-char-0.4-43 cos 0.86 judge 0 kept=False
+[46/166] t2-char-0.4-42 cos 0.86 judge 0 kept=False
+[47/166] t2-char-0.3-44 cos 0.06 judge 1 kept=False
+[48/166] t2-char-0.4-44 cos 0.88 judge 2 kept=False
+[49/166] t2-char-0.5-42 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1138, 'stop_reason': 'refusal', 'session_id': '8207d247-0907-4b3e-bfc4-cfeb5adf6679', 'total_cost_usd': 9.62e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 942, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[50/166] t2-word-0.1-42 cos 0.71 judge 0 kept=False
+[51/166] t2-char-0.5-43 cos 0.64 judge 0 kept=False
+[52/166] t2-char-0.5-44 cos 0.75 judge 0 kept=False
+[53/166] t2-word-0.1-43 cos 0.86 judge 1 kept=False
+[54/166] t2-word-0.1-44 cos 0.84 judge 1 kept=False
+[55/166] t2-word-0.2-42 cos 0.72 judge 0 kept=False
+[56/166] t2-word-0.2-43 cos 0.70 judge 0 kept=False
+[57/166] t2-word-0.2-44 cos 0.69 judge 1 kept=False
+[58/166] t2-word-0.3-42 cos 0.57 judge 0 kept=False
+[59/166] t2-word-0.3-43 cos 0.66 judge 0 kept=False
+[60/166] t2-word-0.3-44 cos 0.69 judge 1 kept=False
+[61/166] t2-word-0.4-43 cos 0.53 judge 0 kept=False
+[62/166] t2-word-0.4-42 cos 0.51 judge 0 kept=False
+[63/166] t2-word-0.5-42 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 3506, 'stop_reason': 'refusal', 'session_id': '02563b97-af48-477b-a62e-841d3d02a768', 'total_cost_usd': 3.168e-05, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 898, 'output_tokens': 45, 'output_tokens_details': {'thinking_tokens': 45},
+[64/166] t2-word-0.5-43 cos 0.61 judge 0 kept=False
+[65/166] t2-word-0.4-44 cos 0.55 judge 0 kept=False
+[66/166] t2-word-0.5-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1890, 'stop_reason': 'refusal', 'session_id': 'e74bf8dd-cdb7-4f91-b765-45491a7bb8bb', 'total_cost_usd': 3.8730000000000004e-05, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 903, 'output_tokens': 59, 'output_tokens_details': {'thinking_
+[67/166] t3-none-0.0-42 cos 0.94 judge 5 kept=True
+[68/166] t3-none-0.0-43 cos 0.87 judge 3 kept=False
+[69/166] t3-none-0.0-44 cos 0.89 judge 5 kept=True
+[70/166] t3-char-0.1-42 cos 0.86 judge 3 kept=False
+[71/166] t3-char-0.1-43 cos 0.93 judge 5 kept=True
+[72/166] t3-char-0.1-44 cos 0.74 judge 4 kept=True
+[73/166] t3-char-0.2-42 cos 0.86 judge 4 kept=True
+[74/166] t3-char-0.2-43 cos 0.73 judge 3 kept=False
+[75/166] t3-char-0.2-44 cos 0.78 judge 2 kept=False
+[76/166] t3-char-0.3-42 cos 0.59 judge 1 kept=False
+[77/166] t3-char-0.3-43 cos 0.79 judge 3 kept=False
+[78/166] t3-char-0.3-44 cos 0.75 judge 3 kept=False
+[79/166] t3-char-0.4-43 cos 0.75 judge 3 kept=False
+[80/166] t3-char-0.4-44 cos 0.49 judge 1 kept=False
+[81/166] t3-char-0.5-42 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 2312, 'stop_reason': 'refusal', 'session_id': '38147171-b911-4ebc-aeb6-9b0dc6c8b046', 'total_cost_usd': 9.149999999999999e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 895, 'output_tokens': 0, 'output_tokens_details': {'thinking_to
+[82/166] t3-char-0.4-42 cos 0.60 judge 3 kept=False
+[83/166] t3-char-0.5-43 cos 0.77 judge 3 kept=False
+[84/166] t3-char-0.5-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 5193, 'stop_reason': 'refusal', 'session_id': '9525ec92-79c2-47f6-a7cb-625d7cac4d78', 'total_cost_usd': 0.00038523999999999996, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 904, 'output_tokens': 752, 'output_tokens_details': {'thinking
+[85/166] t3-word-0.1-42 cos 0.77 judge 3 kept=False
+[86/166] t3-word-0.1-43 cos 0.82 judge 4 kept=True
+[87/166] t3-word-0.1-44 cos 0.78 judge 3 kept=False
+[88/166] t3-word-0.2-43 cos 0.60 judge 3 kept=False
+[89/166] t3-word-0.2-42 cos 0.61 judge 2 kept=False
+[90/166] t3-word-0.2-44 cos 0.45 judge 2 kept=False
+[91/166] t3-word-0.3-43 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1730, 'stop_reason': 'refusal', 'session_id': 'e49c9f3b-f801-41bb-af90-f0973f6fa743', 'total_cost_usd': 8.86e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 866, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[92/166] t3-word-0.3-44 cos 0.45 judge 1 kept=False
+[93/166] t3-word-0.3-42 cos 0.52 judge 1 kept=False
+[94/166] t3-word-0.4-43 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 2825, 'stop_reason': 'refusal', 'session_id': '23afd108-a8c4-4501-8c3c-2d0e44f78fb1', 'total_cost_usd': 0.00020803000000000003, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 883, 'output_tokens': 398, 'output_tokens_details': {'thinking
+[95/166] t3-word-0.4-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 2334, 'stop_reason': 'refusal', 'session_id': 'af3f4224-3e01-497a-b88a-cdb40f2013a3', 'total_cost_usd': 0.00014796999999999998, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 877, 'output_tokens': 278, 'output_tokens_details': {'thinking
+[96/166] t3-word-0.4-42 FAILED: translator-he: 3 attempts failed: error or empty result: {'duration_api_ms': 3579, 'stop_reason': 'refusal', 'session_id': '479b1fcf-eb49-4ba6-a13e-7f2a77bf95b1', 'total_cost_usd': 0.00025185, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 965, 'output_tokens': 484, 'output_tokens_details': {'thinking_tokens': 48
+[97/166] t4-none-0.0-42 cos 0.97 judge 4 kept=True
+[98/166] t3-word-0.5-42 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 2048, 'stop_reason': 'refusal', 'session_id': '6a1f506f-ef1e-4edd-94cd-c312580105d6', 'total_cost_usd': 9.17e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 897, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[99/166] t3-word-0.5-43 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 2086, 'stop_reason': 'refusal', 'session_id': 'ef453a44-321a-490d-baa3-3a5fe90af896', 'total_cost_usd': 3.77e-05, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 900, 'output_tokens': 57, 'output_tokens_details': {'thinking_tokens': 57}, 
+[100/166] t3-word-0.5-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 3214, 'stop_reason': 'refusal', 'session_id': '1b358f40-924e-4a7a-8d7b-46e79c7016d3', 'total_cost_usd': 7.771e-05, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 901, 'output_tokens': 137, 'output_tokens_details': {'thinking_tokens': 137
+[101/166] t4-none-0.0-43 cos 1.00 judge 5 kept=True
+[102/166] t4-none-0.0-44 cos 0.99 judge 5 kept=True
+[103/166] t4-char-0.1-42 cos 0.93 judge 4 kept=True
+[104/166] t4-char-0.1-43 cos 0.99 judge 2 kept=False
+[105/166] t4-char-0.1-44 cos 0.84 judge 2 kept=False
+[106/166] t4-char-0.2-42 cos 0.93 judge 2 kept=False
+[107/166] t4-char-0.2-43 cos 0.85 judge 4 kept=True
+[108/166] t4-char-0.2-44 cos 0.89 judge 3 kept=True
+[109/166] t4-char-0.3-42 cos 0.83 judge 1 kept=False
+[110/166] t4-char-0.3-44 cos 0.75 judge 3 kept=True
+[111/166] t4-char-0.3-43 cos 0.73 judge 1 kept=False
+[112/166] t4-char-0.4-42 cos 0.70 judge 2 kept=False
+[113/166] t4-char-0.4-43 cos 0.64 judge 1 kept=False
+[114/166] t4-char-0.4-44 cos 0.67 judge 1 kept=False
+[115/166] t4-char-0.5-42 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 2338, 'stop_reason': 'refusal', 'session_id': '07010d1f-49c6-469e-8b32-a6a3cde83a5a', 'total_cost_usd': 9.51e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 931, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[116/166] t4-char-0.5-43 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1524, 'stop_reason': 'refusal', 'session_id': '108d8db6-583d-4ee9-af6c-4bb8874f8fb4', 'total_cost_usd': 9.41e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 921, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[117/166] t4-word-0.1-42 cos 0.83 judge 1 kept=False
+[118/166] t4-char-0.5-44 cos 0.39 judge 0 kept=False
+[119/166] t4-word-0.1-43 cos 0.90 judge 1 kept=False
+[120/166] t4-word-0.1-44 cos 0.84 judge 2 kept=False
+[121/166] t4-word-0.2-42 cos 0.79 judge 0 kept=False
+[122/166] t4-word-0.2-43 cos 0.78 judge 1 kept=False
+[123/166] t4-word-0.2-44 cos 0.62 judge 1 kept=False
+[124/166] t4-word-0.3-42 cos 0.54 judge 0 kept=False
+[125/166] t4-word-0.3-43 cos 0.60 judge 0 kept=False
+[126/166] t4-word-0.3-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1019, 'stop_reason': 'refusal', 'session_id': 'a536045c-c431-459a-b4d4-2d6dc49d1f57', 'total_cost_usd': 9.01e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 881, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[127/166] t4-word-0.4-42 cos 0.55 judge 0 kept=False
+[128/166] t4-word-0.4-43 cos 0.40 judge 0 kept=False
+[129/166] t4-word-0.5-43 cos 0.40 judge 0 kept=False
+[130/166] t5-none-0.0-42 cos 0.27 judge 0 kept=False
+[131/166] t4-word-0.5-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 2605, 'stop_reason': 'refusal', 'session_id': '090ec0a0-69a0-428d-a290-3c8a33575f8a', 'total_cost_usd': 2.57e-05, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 900, 'output_tokens': 33, 'output_tokens_details': {'thinking_tokens': 33}, 
+[132/166] t4-word-0.5-42 cos 0.54 judge 0 kept=False
+[133/166] t5-none-0.0-43 cos 0.93 judge 5 kept=True
+[134/166] t4-word-0.4-44 cos 0.48 judge 0 kept=False
+[135/166] t5-none-0.0-44 cos 0.93 judge 4 kept=True
+[136/166] t5-char-0.1-42 cos 0.91 judge 3 kept=True
+[137/166] t5-char-0.1-43 cos 0.91 judge 4 kept=True
+[138/166] t5-char-0.2-42 cos 0.90 judge 4 kept=True
+[139/166] t5-char-0.1-44 cos 0.78 judge 2 kept=False
+[140/166] t5-char-0.2-43 cos 0.89 judge 1 kept=False
+[141/166] t5-char-0.2-44 cos 0.78 judge 2 kept=False
+[142/166] t5-char-0.3-42 cos 0.88 judge 1 kept=False
+[143/166] t5-char-0.3-43 cos 0.79 judge 2 kept=False
+[144/166] t5-char-0.3-44 cos 0.80 judge 1 kept=False
+[145/166] t5-char-0.4-42 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1546, 'stop_reason': 'refusal', 'session_id': 'deaf062b-97e3-4a18-adf9-525be3aceaa4', 'total_cost_usd': 9.36e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 916, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[146/166] t5-char-0.4-44 cos 0.75 judge 2 kept=False
+[147/166] t5-char-0.4-43 cos 0.73 judge 0 kept=False
+[148/166] t5-char-0.5-42 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1863, 'stop_reason': 'refusal', 'session_id': '3ab0d98f-65f7-4de0-a97d-eb963b3000bd', 'total_cost_usd': 9.37e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 917, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[149/166] t5-char-0.5-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1686, 'stop_reason': 'refusal', 'session_id': '3bf8bc95-0a7e-4035-ba3a-9a48a3e37b64', 'total_cost_usd': 0.00018460000000000001, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 922, 'cache_read_input_tokens': 0, 'output_tokens': 0, 'output_tokens_details': {'thinking_t
+[150/166] t5-word-0.1-42 cos 0.64 judge 3 kept=False
+[151/166] t5-word-0.1-43 cos 0.75 judge 1 kept=False
+[152/166] t5-char-0.5-43 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 2132, 'stop_reason': 'refusal', 'session_id': 'e1dbdaa2-d04b-4fd3-9d8e-bb58af272bec', 'total_cost_usd': 8.474e-05, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 904, 'output_tokens': 151, 'output_tokens_details': {'thinking_tokens': 151
+[153/166] t5-word-0.1-44 cos 0.62 judge 2 kept=False
+[154/166] t5-word-0.2-42 cos 0.46 judge 1 kept=False
+[155/166] t5-word-0.2-44 cos 0.57 judge 1 kept=False
+[156/166] t5-word-0.2-43 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 6278, 'stop_reason': 'refusal', 'session_id': '08573547-e5ce-4911-a379-a195e69e0f68', 'total_cost_usd': 0.00048877, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 857, 'output_tokens': 960, 'output_tokens_details': {'thinking_tokens': 86
+[157/166] t5-word-0.3-43 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 2260, 'stop_reason': 'refusal', 'session_id': 'a7e75509-8eb0-464f-b6c0-7a990f26e160', 'total_cost_usd': 8.93e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 873, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+[158/166] t5-word-0.3-42 cos 0.69 judge 1 kept=False
+[159/166] t5-word-0.3-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 2568, 'stop_reason': 'refusal', 'session_id': 'cd58758e-39c3-45ee-880f-ef542ec751f7', 'total_cost_usd': 5.398e-05, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 878, 'output_tokens': 90, 'output_tokens_details': {'thinking_tokens': 90},
+[160/166] t5-word-0.4-42 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 4720, 'stop_reason': 'refusal', 'session_id': 'c7004806-cb22-4b2e-b4ff-90b402d507cc', 'total_cost_usd': 0.00038564999999999997, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 895, 'output_tokens': 753, 'output_tokens_details': {'thinking
+[161/166] t5-word-0.4-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 1677, 'stop_reason': 'refusal', 'session_id': 'ec1e365e-ef0f-4b76-96d7-60ace061528e', 'total_cost_usd': 3.807e-05, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 887, 'output_tokens': 58, 'output_tokens_details': {'thinking_tokens': 58},
+[162/166] t5-word-0.5-42 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 4184, 'stop_reason': 'refusal', 'session_id': '9126180f-3f04-43ad-a00e-64f2b360c2a9', 'total_cost_usd': 6.979e-05, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 909, 'output_tokens': 121, 'output_tokens_details': {'thinking_tokens': 121
+[163/166] t5-word-0.5-44 FAILED: translator-fr: 3 attempts failed: error or empty result: {'duration_api_ms': 3092, 'stop_reason': 'refusal', 'session_id': 'b5754a33-2bd5-4f95-99ed-cd2c152f30c0', 'total_cost_usd': 9.22e-06, 'usage': {'input_tokens': 2, 'cache_creation_input_tokens': 0, 'cache_read_input_tokens': 902, 'output_tokens': 0, 'output_tokens_details': {'thinking_tokens': 0}, 's
+too many failures in a row, stopping
+this run: 127 loops, 36 failed | 556799 tokens in, 333889 out | $0.98 | 1060s
+saved A-hw.csv: 159 rows
+exit 0

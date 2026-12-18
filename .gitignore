@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+.claude/settings.local.json
+homework-draft/
+campai02-L08.docx
+campai02-L08.pdf
+~$*
+# class screenshots: kept on disk, not part of the bonus repo
+screenshots/0[1-8]-*.png
+# duplicate of results/noise-A-hw.png
+/noise-A-hw.png
